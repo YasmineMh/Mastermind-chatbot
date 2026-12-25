@@ -70,10 +70,10 @@ class ValidateFormGame(FormValidationAction):
         attempts.append(slot_value)
 
         if chosen_number == slot_value:
-            return {"attempt": "win"}
+            return {"attempt": "win", "attempts": attempts}
 
         elif len(attempts) == 10:
-            return {"attempt": "loose"}
+            return {"attempt": "loose", "attempts": attempts}
 
         else:
 
@@ -151,7 +151,7 @@ class SubmitFormGame(Action):
         else:
             dispatcher.utter_message(
                 text="Unfortunately, you lost by completing your 10 attempts without guessing the number! The number that I chose was {}".format(
-                    len(chosen_number)
+                    chosen_number
                 )
             )
 

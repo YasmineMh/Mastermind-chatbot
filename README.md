@@ -114,7 +114,7 @@ In 9256 : 0 CP and 4 IP
 In 2596 : 2 CP and 2 IP
 Attempt 8 : Could guess the number?
 Your input ->  2569                                                            
-Congratulations! You did a great job! You guessed the number in 7 attempts
+Congratulations! You did a great job! You guessed the number in 8 attempts
 Your input ->  thankyou                                                        
 You are welcome!
 Your input ->  bye                                                             
